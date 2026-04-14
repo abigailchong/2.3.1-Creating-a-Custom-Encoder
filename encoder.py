@@ -5,7 +5,7 @@ from PIL import ImageGrab, Image
 BLOCK_SIZE = 21 
 TRTL_START_LOC = 220 
 
-message = "I love computer science principles!" # Your secret message here
+message = "I love computer science principles!" # Secret message written here
 
 # Convert message directly to ASCII values (0-255)
 # We no longer need to convert to bits!
@@ -26,7 +26,6 @@ painter.color(255, 0, 0)
 painter.stamp()
 
 # 2. ENCODE MESSAGE
-# We move the turtle and change the BLUE channel to the character's value
 chars_per_row = 8
 index = 0
 
@@ -46,7 +45,7 @@ for val in characters_as_ints:
     painter.stamp()
     index += 1
 
-# --- Screen Capture Logic (Same as original) ---
+# Screen capture logic
 def create_image():
     root = trtl.getcanvas().winfo_toplevel()
     x0 = root.winfo_rootx()
