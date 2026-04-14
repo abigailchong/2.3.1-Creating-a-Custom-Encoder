@@ -13,7 +13,7 @@ except:
     print("ERROR: could not find output.png")
     exit()
 
-# 1. FIND STARTING POINT & BLOCK SIZE (Same as your original logic)
+# 1. FIND STARTING POINT & BLOCK SIZE 
 block_size = 0
 upper_pixel_row = 0
 left_pixel_col = 0
